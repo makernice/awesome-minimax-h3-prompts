@@ -14,7 +14,7 @@ A small mouse and a fluffy cat talk in a living room in an animated-feature look
 
 **MiniMax H3** · prompt by [@MrDasCreates](https://x.com/MrDasCreates/status/2084551020760433134) · 2026-08-04 · ♥ 40
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (644 characters)</summary>

@@ -14,7 +14,7 @@ A timecoded 15-second lesson where each number follows the same pattern of sound
 
 **MiniMax H3** · prompt by [@Strength04_X](https://x.com/Strength04_X/status/2084552480554446929) · 2026-08-04 · ♥ 118
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,961 characters)</summary>

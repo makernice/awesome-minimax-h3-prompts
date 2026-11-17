@@ -14,7 +14,7 @@ A locked-off 15-second room interior where a sunbeam slowly crosses the floor fr
 
 **MiniMax H3** · prompt by [@GlennHasABeard](https://x.com/GlennHasABeard/status/2099240686461604159) · 2026-09-13 · ♥ 10
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (299 characters)</summary>

@@ -14,7 +14,7 @@ A 15-second children's lesson in soft pastel 3D where every shape follows one fi
 
 **MiniMax H3** · prompt by [@Strength04_X](https://x.com/Strength04_X/status/2084586713205317678) · 2026-08-04 · ♥ 61
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,007 characters)</summary>

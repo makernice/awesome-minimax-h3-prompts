@@ -14,7 +14,7 @@ A cliff crumbles into a canyon and the rubble forms a carved title word before c
 
 **MiniMax H3** · prompt by [@CharaspowerAI](https://x.com/CharaspowerAI/status/2088928805561708915) · 2026-08-16 · ♥ 293
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (597 characters)</summary>

@@ -14,7 +14,7 @@ A locked macro shot of a letter seal whose impression becomes a tiny pond with a
 
 **MiniMax H3** · prompt by [@GlennHasABeard](https://x.com/GlennHasABeard/status/2107473740023951434) · 2026-10-06 · ♥ 17
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (258 characters)</summary>

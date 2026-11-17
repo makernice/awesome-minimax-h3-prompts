@@ -14,7 +14,7 @@ A top-down stop-motion clip in which four hands assemble a dragon head from twig
 
 **MiniMax H3** · prompt by [@Maercihh](https://x.com/Maercihh/status/2082704405619679353) · 2026-07-30 · ♥ 65
 
-**Rerun cost** for 12 s: 480p $0.72 · 768p $0.864 · 2K $1.872 · 4K $2.304 (price list v12)
+**Rerun cost** for 12 s: 480p $0.72 · 768p $0.864 · 2K $1.872 · 4K $2.304 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,528 characters)</summary>

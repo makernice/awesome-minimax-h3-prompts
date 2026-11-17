@@ -14,7 +14,7 @@ A fashion ad where a reference girl and a reference pair of sunglasses are locke
 
 **MiniMax H3** · prompt by [@codewithhajra](https://x.com/codewithhajra/status/2090753345434554459) · 2026-08-21 · ♥ 93
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 

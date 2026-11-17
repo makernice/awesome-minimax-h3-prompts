@@ -14,7 +14,7 @@ A photoreal 15-second image-to-video shot follows a female elf warrior in a gray
 
 **MiniMax H3** · prompt by [@ou_zhen599](https://x.com/ou_zhen599/status/2098767994750955881) · 2026-09-12 · ♥ 2
 
-**Rerun cost** for 14 s: 480p $0.84 · 768p $1.008 · 2K $2.184 · 4K $2.688 (price list v12)
+**Rerun cost** for 14 s: 480p $0.84 · 768p $1.008 · 2K $2.184 · 4K $2.688 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (7,590 characters)</summary>

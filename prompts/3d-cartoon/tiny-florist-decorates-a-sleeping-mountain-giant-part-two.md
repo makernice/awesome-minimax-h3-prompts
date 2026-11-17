@@ -14,7 +14,7 @@ The second part of a storyboard-driven story that continues straight from part o
 
 **MiniMax H3** · prompt by [@ManuAGI01](https://x.com/ManuAGI01/status/2086051214425477564) · 2026-08-08 · ♥ 0
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 

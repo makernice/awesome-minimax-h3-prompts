@@ -14,7 +14,7 @@ A found-footage shot behind an arcade player rushes into the CRT screen, resolve
 
 **MiniMax H3** · prompt by [@cocktailpeanut](https://x.com/cocktailpeanut/status/2085835546572800047) · 2026-08-07 · ♥ 56
 
-**Rerun cost** for 14 s: 480p $0.84 · 768p $1.008 · 2K $2.184 · 4K $2.688 (price list v12)
+**Rerun cost** for 14 s: 480p $0.84 · 768p $1.008 · 2K $2.184 · 4K $2.688 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,359 characters)</summary>

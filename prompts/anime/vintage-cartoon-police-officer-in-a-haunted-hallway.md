@@ -14,7 +14,7 @@ A reference image is restyled into a retro 1970s cartoon scene of a police offic
 
 **MiniMax H3** · prompt by [@thefinnmckenty](https://x.com/thefinnmckenty/status/2102140381001617683) · 2026-09-21 · ♥ 670
 
-**Rerun cost** for 6 s: 480p $0.36 · 768p $0.432 · 2K $0.936 · 4K $1.152 (price list v12)
+**Rerun cost** for 6 s: 480p $0.36 · 768p $0.432 · 2K $0.936 · 4K $1.152 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 

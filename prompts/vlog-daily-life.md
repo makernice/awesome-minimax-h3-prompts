@@ -14,7 +14,7 @@ A red-haired young woman sits at a sushi counter in one uninterrupted 15-second 
 
 **MiniMax H3** · prompt by [@EndFolding79421](https://x.com/EndFolding79421/status/2101007280040784269) · 2026-09-18 · ♥ 123
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -201,7 +201,7 @@ Hands draw a portrait from a blank white page with a graphite pencil, starting w
 
 **MiniMax H3** · prompt by [@Just_sharon7](https://x.com/Just_sharon7/status/2095473707611553897) · 2026-09-03 · ♥ 217
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (3,280 characters)</summary>
@@ -240,7 +240,7 @@ A vertical 15-second vlog of one young woman at the sea, with her face, hair and
 
 **MiniMax H3** · prompt by [@ayzalnooor24521](https://x.com/ayzalnooor24521/status/2086671141998059973) · 2026-08-10 · ♥ 188
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (3,349 characters)</summary>
@@ -318,7 +318,7 @@ A young creator walks a daytime market, watches a chef cook Pad Thai and tastes 
 
 **MiniMax H3** · prompt by [@nawalsehar](https://x.com/nawalsehar/status/2085233880353915217) · 2026-08-06 · ♥ 152
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (823 characters)</summary>
@@ -344,7 +344,7 @@ A streamer in a plush-filled room glances toward a chat panel as she speaks; use
 
 **MiniMax H3** · prompt by [@GlitterPixely](https://x.com/GlitterPixely/status/2084481873158328598) · 2026-08-04 · ♥ 259
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (4,289 characters)</summary>

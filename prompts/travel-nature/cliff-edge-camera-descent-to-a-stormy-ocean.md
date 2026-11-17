@@ -14,7 +14,7 @@ A woman stands on a windy cliff and the camera tilts down over the edge toward c
 
 **MiniMax H3** · prompt by [@umesh_ai](https://x.com/umesh_ai/status/2082700637444452380) · 2026-07-30 · ♥ 75
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (492 characters)</summary>

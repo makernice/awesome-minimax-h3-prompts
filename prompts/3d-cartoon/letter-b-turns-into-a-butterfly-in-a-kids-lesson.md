@@ -14,7 +14,7 @@ An educational clip for young children where the word Butterfly transforms into 
 
 **MiniMax H3** · prompt by [@umesh_ai](https://x.com/umesh_ai/status/2084892304582885414) · 2026-08-05 · ♥ 185
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (5,557 characters)</summary>

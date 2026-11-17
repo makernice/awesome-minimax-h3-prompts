@@ -14,7 +14,7 @@ A 15-second luxury product showcase with timed shots, starting from macro tracki
 
 **MiniMax H3** · prompt by [@LudovicCreator](https://x.com/LudovicCreator/status/2082783319075291312) · 2026-07-30 · ♥ 108
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,386 characters)</summary>

@@ -14,7 +14,7 @@ A pale woman in a patchwork Victorian coat stands in a handmade collage world in
 
 **MiniMax H3** · prompt by [@bmx_ai13](https://x.com/bmx_ai13/status/2097133820382425131) · 2026-09-08 · ♥ 13
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,953 characters)</summary>

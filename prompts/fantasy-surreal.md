@@ -14,7 +14,7 @@ A locked-camera 15-second shot where a drop of white ink sinking in water stretc
 
 **MiniMax H3** · prompt by [@GlennHasABeard](https://x.com/GlennHasABeard/status/2112325403582832865) · 2026-10-19 · ♥ 21
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (323 characters)</summary>
@@ -44,7 +44,7 @@ A locked macro shot of a letter seal whose impression becomes a tiny pond with a
 
 **MiniMax H3** · prompt by [@GlennHasABeard](https://x.com/GlennHasABeard/status/2107473740023951434) · 2026-10-06 · ♥ 17
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (258 characters)</summary>
@@ -74,7 +74,7 @@ A short cinematic clip of a woman in a brown jacket approaching and gently strok
 
 **MiniMax H3** · prompt by [@laviniavelle](https://x.com/laviniavelle/status/2106981798001680517) · 2026-10-05 · ♥ 201
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (620 characters)</summary>
@@ -100,7 +100,7 @@ A drone shot looks down on an empty lot as a glass tower builds itself between y
 
 **MiniMax H3** · prompt by [@Zyrellix](https://x.com/Zyrellix/status/2101221316229558505) · 2026-09-19 · ♥ 163
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,169 characters)</summary>
@@ -152,7 +152,7 @@ Machine parts torn from an unstable energy reactor lock together into huge indus
 
 **MiniMax H3** · prompt by [@CharaspowerAI](https://x.com/CharaspowerAI/status/2100540300800254320) · 2026-09-17 · ♥ 55
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,333 characters)</summary>
@@ -184,7 +184,7 @@ A photoreal 15-second image-to-video shot follows a female elf warrior in a gray
 
 **MiniMax H3** · prompt by [@ou_zhen599](https://x.com/ou_zhen599/status/2098767994750955881) · 2026-09-12 · ♥ 2
 
-**Rerun cost** for 14 s: 480p $0.84 · 768p $1.008 · 2K $2.184 · 4K $2.688 (price list v12)
+**Rerun cost** for 14 s: 480p $0.84 · 768p $1.008 · 2K $2.184 · 4K $2.688 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (7,590 characters)</summary>
@@ -216,7 +216,7 @@ A photorealistic 15-second sci-fi scene shows a woman with a metallic prosthetic
 
 **MiniMax H3** · prompt by [@ou_zhen599](https://x.com/ou_zhen599/status/2097274253179806124) · 2026-09-08 · ♥ 22
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (6,231 characters)</summary>
@@ -246,7 +246,7 @@ A pale woman in a patchwork Victorian coat stands in a handmade collage world in
 
 **MiniMax H3** · prompt by [@bmx_ai13](https://x.com/bmx_ai13/status/2097133820382425131) · 2026-09-08 · ♥ 13
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,953 characters)</summary>
@@ -288,7 +288,7 @@ A reference character is assembled step by step in a fast, high-tech digital bui
 
 **MiniMax H3** · prompt by [@aimikoda](https://x.com/aimikoda/status/2095651474797641955) · 2026-09-03 · ♥ 556
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -326,7 +326,7 @@ A title sequence opening on a smooth monolithic titanium surface in darkness, de
 
 **MiniMax H3** · prompt by [@CharaspowerAI](https://x.com/CharaspowerAI/status/2095527374444003437) · 2026-09-03 · ♥ 50
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,372 characters)</summary>
@@ -358,7 +358,7 @@ A 15-second Y2K fashion film pairing one live-action idol with a small 2D manga 
 
 **MiniMax H3** · prompt by [@ImaStudio_ai](https://x.com/ImaStudio_ai/status/2095357375549182080) · 2026-09-03 · ♥ 33
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (4,871 characters)</summary>
@@ -413,7 +413,7 @@ A reference-image template showing one maker's hands rebuilding the pictured sub
 
 **MiniMax H3** · prompt by [@aimikoda](https://x.com/aimikoda/status/2095141166962311555) · 2026-09-02 · ♥ 880
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (3,279 characters)</summary>
@@ -439,7 +439,7 @@ A 15-second title sequence that opens on polished metal racing through darkness,
 
 **MiniMax H3** · prompt by [@CharaspowerAI](https://x.com/CharaspowerAI/status/2093715484910731416) · 2026-08-29 · ♥ 129
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,264 characters)</summary>
@@ -465,7 +465,7 @@ A wide shot of burning embers turning into a giant rotating fire vortex that sha
 
 **MiniMax H3** · prompt by [@CharaspowerAI](https://x.com/CharaspowerAI/status/2089291191447605442) · 2026-08-17 · ♥ 156
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (595 characters)</summary>
@@ -491,7 +491,7 @@ A cliff crumbles into a canyon and the rubble forms a carved title word before c
 
 **MiniMax H3** · prompt by [@CharaspowerAI](https://x.com/CharaspowerAI/status/2088928805561708915) · 2026-08-16 · ♥ 293
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (597 characters)</summary>
@@ -517,7 +517,7 @@ A woman in a dark spacesuit runs through a corridor lit by red alarms, collapses
 
 **MiniMax H3** · prompt by [@ItsCosmicAnts](https://x.com/ItsCosmicAnts/status/2087839534155211198) · 2026-08-13 · ♥ 30
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (747 characters)</summary>
@@ -543,7 +543,7 @@ Shaky first-person phone footage in which a new person and vehicle appear every 
 
 **MiniMax H3** · prompt by [@sadlemonjuice](https://x.com/sadlemonjuice/status/2087131708223046088) · 2026-08-11 · ♥ 8
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (3,869 characters)</summary>
@@ -575,7 +575,7 @@ A vertical 10-second poster animation that starts in near darkness and adds inte
 
 **MiniMax H3** · prompt by [@LudovicCreator](https://x.com/LudovicCreator/status/2087116928473006428) · 2026-08-11 · ♥ 135
 
-**Rerun cost** for 10 s: 480p $0.60 · 768p $0.72 · 2K $1.56 · 4K $1.92 (price list v12)
+**Rerun cost** for 10 s: 480p $0.60 · 768p $0.72 · 2K $1.56 · 4K $1.92 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,367 characters)</summary>
@@ -601,7 +601,7 @@ A hyper-realistic 15-second battle where a dragon descends on a fleet of wooden 
 
 **MiniMax H3** · prompt by [@Diplomeme](https://x.com/Diplomeme/status/2086833428713116099) · 2026-08-10 · ♥ 66
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,380 characters)</summary>
@@ -641,7 +641,7 @@ A found-footage shot behind an arcade player rushes into the CRT screen, resolve
 
 **MiniMax H3** · prompt by [@cocktailpeanut](https://x.com/cocktailpeanut/status/2085835546572800047) · 2026-08-07 · ♥ 56
 
-**Rerun cost** for 14 s: 480p $0.84 · 768p $1.008 · 2K $2.184 · 4K $2.688 (price list v12)
+**Rerun cost** for 14 s: 480p $0.84 · 768p $1.008 · 2K $2.184 · 4K $2.688 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,359 characters)</summary>
@@ -667,7 +667,7 @@ A vertical retro-futurist gouache-style animation of a bored lunar librarian who
 
 **MiniMax H3** · prompt by [@airina_xyz](https://x.com/airina_xyz/status/2085784390903173149) · 2026-08-07 · ♥ 1
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (4,748 characters)</summary>
@@ -745,7 +745,7 @@ A very short prompt in Turkish asks for a multi-shot, documentary-style concert 
 
 **MiniMax H3** · prompt by [@ozansihay](https://x.com/ozansihay/status/2085420070952649179) · 2026-08-06 · ♥ 236
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12; original is 110 s, max 15 s per run)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15; original is 110 s, max 15 s per run)
 
 <details>
 <summary><b>Prompt</b> (329 characters)</summary>
@@ -771,7 +771,7 @@ A single dancer moves through a beat-driven world where each kick compresses spa
 
 **MiniMax H3** · prompt by [@lepadphone](https://x.com/lepadphone/status/2084637679254376793) · 2026-08-04 · ♥ 291
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,454 characters)</summary>
@@ -813,7 +813,7 @@ A numbered-block prompt for a 15-second surreal laundromat scene where a washer 
 
 **MiniMax H3** · prompt by [@opener_ai](https://x.com/opener_ai/status/2084075915706052621) · 2026-08-03 · ♥ 21
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,172 characters)</summary>
@@ -864,7 +864,7 @@ A still sci-fi poster is animated into a ten-second reveal where the frame, typo
 
 **MiniMax H3** · prompt by [@LudovicCreator](https://x.com/LudovicCreator/status/2083628852165672988) · 2026-08-01 · ♥ 55
 
-**Rerun cost** for 10 s: 480p $0.60 · 768p $0.72 · 2K $1.56 · 4K $1.92 (price list v12)
+**Rerun cost** for 10 s: 480p $0.60 · 768p $0.72 · 2K $1.56 · 4K $1.92 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,290 characters)</summary>
@@ -891,7 +891,7 @@ A top-down stop-motion clip in which four hands assemble a dragon head from twig
 
 **MiniMax H3** · prompt by [@Maercihh](https://x.com/Maercihh/status/2082704405619679353) · 2026-07-30 · ♥ 65
 
-**Rerun cost** for 12 s: 480p $0.72 · 768p $0.864 · 2K $1.872 · 4K $2.304 (price list v12)
+**Rerun cost** for 12 s: 480p $0.72 · 768p $0.864 · 2K $1.872 · 4K $2.304 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,528 characters)</summary>

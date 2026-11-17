@@ -14,7 +14,7 @@ A single continuous fixed-camera take of a woman in profile as a train arrives, 
 
 **MiniMax H3** · prompt by [@kentdhani](https://x.com/kentdhani/status/2107736392247992627) · 2026-10-07 · ♥ 202
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (8,562 characters)</summary>

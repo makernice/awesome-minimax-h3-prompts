@@ -14,7 +14,7 @@ A world-build style prompt with a look bible and hero lock for a wingsuit pilot 
 
 **MiniMax H3** · prompt by [@sebatheepan](https://x.com/sebatheepan/status/2082731549707927857) · 2026-07-30 · ♥ 23
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,166 characters)</summary>

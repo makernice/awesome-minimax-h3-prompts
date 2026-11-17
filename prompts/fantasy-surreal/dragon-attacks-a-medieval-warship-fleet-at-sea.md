@@ -14,7 +14,7 @@ A hyper-realistic 15-second battle where a dragon descends on a fleet of wooden 
 
 **MiniMax H3** · prompt by [@Diplomeme](https://x.com/Diplomeme/status/2086833428713116099) · 2026-08-10 · ♥ 66
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,380 characters)</summary>

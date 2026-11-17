@@ -14,7 +14,7 @@ A 16:9 ecommerce page concept built around one product image, describing a fast 
 
 **MiniMax H3** · prompt by [@ImaStudio_ai](https://x.com/ImaStudio_ai/status/2085211946815758841) · 2026-08-06 · ♥ 32
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 

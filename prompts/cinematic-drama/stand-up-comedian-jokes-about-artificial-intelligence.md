@@ -14,7 +14,7 @@ A live comedy club special in five timed shots, with scripted jokes delivered li
 
 **MiniMax H3** · prompt by [@azed_ai](https://x.com/azed_ai/status/2087208466264076759) · 2026-08-11 · ♥ 87
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,936 characters)</summary>

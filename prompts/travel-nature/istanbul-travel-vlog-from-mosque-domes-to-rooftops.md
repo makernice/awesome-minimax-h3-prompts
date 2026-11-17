@@ -14,7 +14,7 @@ A 15-second travel vlog runs from a whispered ASMR intro through a spinning self
 
 **MiniMax H3** · prompt by [@Zyrellix](https://x.com/Zyrellix/status/2096817125864484954) · 2026-09-07 · ♥ 147
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,049 characters)</summary>

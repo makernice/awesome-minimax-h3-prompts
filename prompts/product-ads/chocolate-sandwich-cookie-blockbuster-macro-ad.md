@@ -14,7 +14,7 @@ A 15-second 3:4 vertical cookie commercial mixes action-movie camera moves with 
 
 **MiniMax H3 Max** · prompt by [@itxabdullaa](https://x.com/itxabdullaa/status/2097647954354160120) · 2026-09-09 · ♥ 144
 
-**Rerun cost** for 15 s: 480p $0.67824 · 768p $1.02816 · 1080p $2.304 (price list v12)
+**Rerun cost** for 15 s: 480p $0.67824 · 768p $1.02816 · 1080p $2.304 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,970 characters)</summary>

@@ -14,7 +14,7 @@ A numbered-block prompt for a 15-second surreal laundromat scene where a washer 
 
 **MiniMax H3** · prompt by [@opener_ai](https://x.com/opener_ai/status/2084075915706052621) · 2026-08-03 · ♥ 21
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,172 characters)</summary>

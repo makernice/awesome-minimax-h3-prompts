@@ -14,7 +14,7 @@ A fast anime title sequence cutting between pink, red and black-haired swordswom
 
 **MiniMax H3** · prompt by [@aimikoda](https://x.com/aimikoda/status/2083611951003734471) · 2026-08-01 · ♥ 216
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 

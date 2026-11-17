@@ -1,7 +1,33 @@
 <a id="top"></a>
 # 🛍️ Product (UGC & Ads) — MiniMax H3 prompts
 
-18 prompts · Product shots, commercials and UGC-style ads. · [← All categories](../README.md#%EF%B8%8F-browse-by-category)
+19 prompts · Product shots, commercials and UGC-style ads. · [← All categories](../README.md#%EF%B8%8F-browse-by-category)
+
+<a id="p-2121861031857426626"></a>
+### Sketch-to-3D Mercedes-AMG Book Reveal
+
+<a href="https://makernice.com/models/minimax-h3/?prompt=2121861031857426626&utm_source=github&utm_medium=prompts-repo&utm_campaign=awesome-minimax-h3-prompts#playground"><img src="https://pbs.twimg.com/amplify_video_thumb/2121860981647122432/img/BGeg0mazksvV_KJI.jpg?format=webp&name=small" height="300" alt="Sketch-to-3D Mercedes-AMG Book Reveal — MiniMax H3"></a>
+
+Black-gloved hands open a Mercedes-AMG book where line sketches of a G 63 and a red GT 4-Door morph into 3D models, then the red coupe glows in a dark smoky studio.
+
+`Product (UGC & Ads)` `10 s` `16:9` `Multi-shot` `Transitions & effects`
+
+**MiniMax H3** · prompt by [@Zyrellix](https://x.com/Zyrellix/status/2121861031857426626) · 2026-11-15 · ♥ 201
+
+**Rerun cost** for 10 s: 480p $0.60 · 768p $0.72 · 2K $1.56 · 4K $1.92 (price list v15)
+
+<details>
+<summary><b>Prompt</b> (1,211 characters)</summary>
+
+```text
+Cinematic product reveal video, dark studio background. Hands in black gloves hold open a large luxury hardcover Mercedes-AMG book. Left page shows bold text "MERCEDES-AMG G 63 — THE ICONIC-AMG OFF-ROAD LEGEND" with a side-view line drawing of a black G-Wagon that smoothly transforms into a highly detailed 3D black Mercedes-AMG G 63 model sitting on the page, complete with red brake calipers and accurate dimensions.The book page turns to reveal "MERCEDES-AMG GT 4-DOOR PERFORMANCE MEETS ELEGANCE". A red line sketch of a sleek coupe morphs into a glossy metallic red Mercedes-AMG GT 4-Door Coupe 3D model resting on the page. Black-gloved hands carefully lift the red car model off the book pages.Cut to a dramatic studio shot: the same red Mercedes-AMG GT 4-Door Coupe sits on a dark floor, headlights illuminated with sharp LED daytime running lights, black multi-spoke wheels, AMG badging, subtle exhaust smoke drifting behind. Slow cinematic camera push-in, premium lighting, ultra-realistic, high-end automotive commercial style, 4K, shallow depth of  notes for best results:Smooth morphing transitions from 2D illustration 3D model Black gloves, premium book aesthetic Dark, luxurious studio lighting.
+```
+
+</details>
+
+**[▶ Run MiniMax H3 on Makernice](https://makernice.com/models/minimax-h3/?prompt=2121861031857426626&utm_source=github&utm_medium=prompts-repo&utm_campaign=awesome-minimax-h3-prompts#playground)** · [Original post](https://x.com/Zyrellix/status/2121861031857426626) · [↑ Top](#top)
+
+---
 
 <a id="p-2105895582275657852"></a>
 ### Romantic Evening Perfume Commercial
@@ -14,7 +40,7 @@ A multi-scene luxury fragrance spot that begins with a brunette woman in a white
 
 **MiniMax H3** · prompt by [@CaliraVal](https://x.com/CaliraVal/status/2105895582275657852) · 2026-10-02 · ♥ 225
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,847 characters)</summary>
@@ -58,7 +84,7 @@ A 3:4 gourmet dessert advert is laid out as a single-page storyboard of 8 produc
 
 **MiniMax H3** · prompt by [@itxsarmadd](https://x.com/itxsarmadd/status/2099447346061087216) · 2026-09-14 · ♥ 89
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,264 characters)</summary>
@@ -132,7 +158,7 @@ A 15-second 3:4 vertical cookie commercial mixes action-movie camera moves with 
 
 **MiniMax H3 Max** · prompt by [@itxabdullaa](https://x.com/itxabdullaa/status/2097647954354160120) · 2026-09-09 · ♥ 144
 
-**Rerun cost** for 15 s: 480p $0.67824 · 768p $1.02816 · 1080p $2.304 (price list v12)
+**Rerun cost** for 15 s: 480p $0.67824 · 768p $1.02816 · 1080p $2.304 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,970 characters)</summary>
@@ -174,7 +200,7 @@ A 3:4 premium dessert ad is planned as a single-page storyboard of 8 product-foc
 
 **MiniMax H3** · prompt by [@itxabdullaa](https://x.com/itxabdullaa/status/2097307424638333063) · 2026-09-08 · ♥ 111
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (3,146 characters)</summary>
@@ -303,7 +329,7 @@ A single-page 3:4 premium storyboard for a frozen dessert commercial, laid out a
 
 **MiniMax H3** · prompt by [@itxabdullaa](https://x.com/itxabdullaa/status/2096555195618689457) · 2026-09-06 · ♥ 175
 
-**Rerun cost** for 10 s: 480p $0.60 · 768p $0.72 · 2K $1.56 · 4K $1.92 (price list v12)
+**Rerun cost** for 10 s: 480p $0.60 · 768p $0.72 · 2K $1.56 · 4K $1.92 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,352 characters)</summary>
@@ -377,7 +403,7 @@ A premium vertical burger ad opening on a macro shot of a toasted bun, written s
 
 **MiniMax H3** · prompt by [@aimikoda](https://x.com/aimikoda/status/2094279178602283013) · 2026-08-31 · ♥ 418
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,483 characters)</summary>
@@ -403,7 +429,7 @@ A fashion ad where a reference girl and a reference pair of sunglasses are locke
 
 **MiniMax H3** · prompt by [@codewithhajra](https://x.com/codewithhajra/status/2090753345434554459) · 2026-08-21 · ♥ 93
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -503,7 +529,7 @@ A 15-second photorealistic product-fashion video that treats an uploaded referen
 
 **MiniMax H3** · prompt by [@CaliraVal](https://x.com/CaliraVal/status/2089221706435248245) · 2026-08-17 · ♥ 171
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -575,7 +601,7 @@ A 15-second product ad opening on the earbuds and case, then following a stylish
 
 **MiniMax H3** · prompt by [@ayzalnooor24521](https://x.com/ayzalnooor24521/status/2087042771257540945) · 2026-08-11 · ♥ 174
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (539 characters)</summary>
@@ -601,7 +627,7 @@ A fast launch ad for an AI video platform built from nine storyboard image refer
 
 **MiniMax H3** · prompt by [@abulu8](https://x.com/abulu8/status/2085626141759709286) · 2026-08-07 · ♥ 10
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (6,849 characters)</summary>
@@ -677,7 +703,7 @@ A music-style commercial with a female artist and two dancers walking a night st
 
 **MiniMax H3** · prompt by [@Inshrah_ali_](https://x.com/Inshrah_ali_/status/2085595583927185447) · 2026-08-07 · ♥ 71
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,223 characters)</summary>
@@ -728,7 +754,7 @@ A 16:9 ecommerce page concept built around one product image, describing a fast 
 
 **MiniMax H3** · prompt by [@ImaStudio_ai](https://x.com/ImaStudio_ai/status/2085211946815758841) · 2026-08-06 · ♥ 32
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -762,7 +788,7 @@ A 15-second realistic UGC-style advertisement of a young woman sharing a matcha 
 
 **MiniMax H3** · prompt by [@SimplyAnnisa](https://x.com/SimplyAnnisa/status/2084241879097303513) · 2026-08-03 · ♥ 112
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -794,7 +820,7 @@ A surreal 15-second film in a monochrome blue studio using three reference image
 
 **MiniMax H3** · prompt by [@egeberkina](https://x.com/egeberkina/status/2083301476206588086) · 2026-07-31 · ♥ 234
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,247 characters)</summary>
@@ -824,7 +850,7 @@ A camcorder-style vlog of a young woman picking up a fictional lip tint in a mal
 
 **MiniMax H3** · prompt by [@saniaspeaks_](https://x.com/saniaspeaks_/status/2083043197937209852) · 2026-07-31 · ♥ 182
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (605 characters)</summary>
@@ -850,7 +876,7 @@ A 15-second luxury product showcase with timed shots, starting from macro tracki
 
 **MiniMax H3** · prompt by [@LudovicCreator](https://x.com/LudovicCreator/status/2082783319075291312) · 2026-07-30 · ♥ 108
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,386 characters)</summary>
@@ -884,7 +910,7 @@ A 15-second fashion product video with timed cuts from a three-quarter angle to 
 
 **MiniMax H3** · prompt by [@LudovicCreator](https://x.com/LudovicCreator/status/2082745557085241351) · 2026-07-30 · ♥ 57
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12; original is 30 s, max 15 s per run)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15; original is 30 s, max 15 s per run)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -925,7 +951,7 @@ A single-page storyboard prompt for a luxury jewelry commercial, moving from mac
 
 **MiniMax H3** · prompt by [@itxabdullaa](https://x.com/itxabdullaa/status/2082667261718872509) · 2026-07-30 · ♥ 135
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,027 characters)</summary>

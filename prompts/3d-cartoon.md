@@ -14,7 +14,7 @@ A 15-second action-comedy animation where a person sends a text by mistake and a
 
 **MiniMax H3** · prompt by [@AllaAisling](https://x.com/AllaAisling/status/2095976391120494764) · 2026-09-04 · ♥ 37
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,990 characters)</summary>
@@ -89,7 +89,7 @@ A 15-second hand-drawn tribal comedy in which a dignified antelope priestess pri
 
 **MiniMax H3** · prompt by [@ImaStudio_ai](https://x.com/ImaStudio_ai/status/2095459819184693578) · 2026-09-03 · ♥ 48
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,711 characters)</summary>
@@ -149,7 +149,7 @@ A single take of a cat pouncing at a laser dot that moves away, ending on a conf
 
 **MiniMax H3** · prompt by [@GlennHasABeard](https://x.com/GlennHasABeard/status/2094472529939136738) · 2026-08-31 · ♥ 19
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -183,7 +183,7 @@ A 15-second stylized 3D toon piece with low-poly forms, a strict yellow, black a
 
 **MiniMax H3** · prompt by [@ZaraIrahh](https://x.com/ZaraIrahh/status/2087762931777716345) · 2026-08-13 · ♥ 125
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -236,7 +236,7 @@ The second part of a storyboard-driven story that continues straight from part o
 
 **MiniMax H3** · prompt by [@ManuAGI01](https://x.com/ManuAGI01/status/2086051214425477564) · 2026-08-08 · ♥ 0
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -1648,7 +1648,7 @@ A girl in a sunny forest meets a friendly dinosaur whose sneeze releases colorfu
 
 **MiniMax H3** · prompt by [@albertgao](https://x.com/albertgao/status/2085137397134561487) · 2026-08-05 · ♥ 1
 
-**Rerun cost** for 5 s: 480p $0.30 · 768p $0.36 · 2K $0.78 · 4K $0.96 (price list v12)
+**Rerun cost** for 5 s: 480p $0.30 · 768p $0.36 · 2K $0.78 · 4K $0.96 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (279 characters)</summary>
@@ -1677,7 +1677,7 @@ An educational clip for young children where the word Butterfly transforms into 
 
 **MiniMax H3** · prompt by [@umesh_ai](https://x.com/umesh_ai/status/2084892304582885414) · 2026-08-05 · ♥ 185
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (5,557 characters)</summary>
@@ -1703,7 +1703,7 @@ A 15-second children's lesson in soft pastel 3D where every shape follows one fi
 
 **MiniMax H3** · prompt by [@Strength04_X](https://x.com/Strength04_X/status/2084586713205317678) · 2026-08-04 · ♥ 61
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,007 characters)</summary>
@@ -1753,7 +1753,7 @@ A timecoded 15-second lesson where each number follows the same pattern of sound
 
 **MiniMax H3** · prompt by [@Strength04_X](https://x.com/Strength04_X/status/2084552480554446929) · 2026-08-04 · ♥ 118
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,961 characters)</summary>
@@ -1792,7 +1792,7 @@ A small mouse and a fluffy cat talk in a living room in an animated-feature look
 
 **MiniMax H3** · prompt by [@MrDasCreates](https://x.com/MrDasCreates/status/2084551020760433134) · 2026-08-04 · ♥ 40
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (644 characters)</summary>
@@ -1818,7 +1818,7 @@ A JSON-structured 9:16 stylized 3D animation ad where a hesitant runner shatters
 
 **MiniMax H3** · prompt by [@sebatheepan](https://x.com/sebatheepan/status/2084311486277599712) · 2026-08-03 · ♥ 33
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (3,981 characters)</summary>
@@ -1844,7 +1844,7 @@ Rounded 3D kids' animation where letters A to D transform into objects with narr
 
 **MiniMax H3** · prompt by [@umesh_ai](https://x.com/umesh_ai/status/2084227244533411987) · 2026-08-03 · ♥ 464
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (4,307 characters)</summary>

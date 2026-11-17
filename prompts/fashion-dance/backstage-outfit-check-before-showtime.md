@@ -14,7 +14,7 @@ A glamorous performer with sparkling crystal earrings and a silver sequin look p
 
 **MiniMax H3** · prompt by [@Zyrellix](https://x.com/Zyrellix/status/2105132975641735258) · 2026-09-30 · ♥ 144
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,092 characters)</summary>

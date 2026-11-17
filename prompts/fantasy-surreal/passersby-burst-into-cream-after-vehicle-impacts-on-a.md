@@ -14,7 +14,7 @@ Shaky first-person phone footage in which a new person and vehicle appear every 
 
 **MiniMax H3** · prompt by [@sadlemonjuice](https://x.com/sadlemonjuice/status/2087131708223046088) · 2026-08-11 · ♥ 8
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (3,869 characters)</summary>

@@ -1,7 +1,156 @@
 <a id="top"></a>
 # 👗 Fashion & Dance — MiniMax H3 prompts
 
-12 prompts · Outfits, lookbooks, runway walks and dance. · [← All categories](../README.md#%EF%B8%8F-browse-by-category)
+14 prompts · Outfits, lookbooks, runway walks and dance. · [← All categories](../README.md#%EF%B8%8F-browse-by-category)
+
+<a id="p-2122160843324592416"></a>
+### K-Fashion Magazine Edit With Red Checkerboard
+
+<a href="https://makernice.com/models/minimax-h3/?utm_source=github&utm_medium=prompts-repo&utm_campaign=awesome-minimax-h3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2122160589120397312/img/BPLECg7d9bbswNaK.jpg?format=webp&name=small" height="300" alt="K-Fashion Magazine Edit With Red Checkerboard — MiniMax H3"></a>
+
+A 15-second Korean fashion editorial in three looks, cut against scarlet checkerboard strips, burgundy panels and grid layouts, ending on a CRIMSON INDEX cover pose.
+
+`Fashion & Dance` `15 s` `16:9` `Sound cues` `Transitions & effects` `Needs reference images`
+
+**MiniMax H3** · prompt by [@ImaStudio_ai](https://x.com/ImaStudio_ai/status/2122160843324592416) · 2026-11-16 · ♥ 63
+
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
+
+> The original uses reference images. Add your own reference images when you rerun it.
+
+<details>
+<summary><b>Prompt</b> (2,446 characters)</summary>
+
+```text
+Create a 15-second live-action Korean fashion editorial. 16:9 landscape, 24 fps, exactly nine full-frame shots. Keep the model’s face and key actions within a centered 9:16 safe crop.
+Character
+Use @Image1 as the only identity reference. Feature one adult Korean woman throughout. Preserve her face, skin tone, long dark-brown waves, wispy bangs, and natural proportions. Do not copy the reference outfit, pose, or background.
+Visual style
+A red fashion magazine in motion. Pair realistic skin and directional studio lighting with crisp 2D graphics, cool-white negative space, and a palette of scarlet, burgundy, black, and white. Use one leading graphic per shot: a checkerboard strip, a fine black grid, or a burgundy diagonal panel. Keep graphics away from her eyes.
+Wardrobe
+Shots 01–03: Fitted black-and-white top and high-waisted burgundy skirt.
+Shots 04–06: Scarlet cropped blazer, black high-waisted skirt, and tall boots.
+Shots 07–09: Asymmetric burgundy dress and silver earrings.
+Change outfits only on the hard cuts into shots 04 and 07. No wardrobe morphing within shots.
+Shot sequence
+0.0–1.6s | Beauty close-up. She lifts her gaze as a red checkerboard strip slides behind her shoulder.
+1.6–3.2s | Full body. She takes half a step and looks back as a burgundy panel slides in.
+3.2–4.8s | Seated medium shot. She lowers her hand from her jaw as a fine black grid rises behind her.
+4.8–6.4s | Half-body. In the scarlet blazer, she brushes her hair back as a checkerboard strip sweeps behind her.
+6.4–8.0s | Low-angle medium shot. She settles one hand on her waist as burgundy diagonals close in from the sides.
+8.0–9.6s | Locked close-up. She lowers her chin, then meets the lens. A fine grid stops behind her shoulder.
+9.6–11.2s | Full body. In the burgundy dress, she turns and rests one hand on a rail. A checkerboard strip follows the rail’s line.
+11.2–12.8s | Shoulder close-up. She adjusts one earring as the graphics pull back into a single red panel.
+12.8–15.0s | Final cover. She turns to face the lens. Frame her right of center with clean title space on the left. Hold completely still for the final 0.5 seconds.
+Music and finish
+Use a 120 BPM K-pop fashion-pop instrumental with no vocals. Time the graphics to the beat or her gestures. Add CRIMSON INDEX and ISSUE 01 in post for clean, readable type. Keep the movement natural and restrained. No dancing, extra people, identity drift, storyboard grids, or fade to black.
+```
+
+</details>
+
+**[▶ Run MiniMax H3 on Makernice](https://makernice.com/models/minimax-h3/?utm_source=github&utm_medium=prompts-repo&utm_campaign=awesome-minimax-h3-prompts)** · [Original post](https://x.com/ImaStudio_ai/status/2122160843324592416) · [↑ Top](#top)
+
+---
+
+<a id="p-2118387872302825914"></a>
+### Studio Dance MV With 30 Backup Dancers
+
+<a href="https://makernice.com/models/minimax-h3/?utm_source=github&utm_medium=prompts-repo&utm_campaign=awesome-minimax-h3-prompts"><img src="https://pbs.twimg.com/amplify_video_thumb/2118226587246120960/img/tIEZ3pxdY6msjEWd.jpg?format=webp&name=small" height="300" alt="Studio Dance MV With 30 Backup Dancers — MiniMax H3"></a>
+
+A multi-shot dance music video in a striped white studio: a blonde lead in a neon visor fronts a large troupe, with overhead mirror-floor shots and an OWN IT title card.
+
+`Fashion & Dance` `33 s` `16:9` `Multi-shot` `Sound cues` `Transitions & effects` `Needs reference images`
+
+**MiniMax H3** · prompt by [@Israa_Ali2077](https://x.com/Israa_Ali2077/status/2118387872302825914) · 2026-11-05 · ♥ 45
+
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15; original is 33 s, max 15 s per run)
+
+> The original uses reference images. Add your own reference images when you rerun it.
+
+<details>
+<summary><b>Prompt</b> (11,022 characters)</summary>
+
+```text
+Shared reference and character lock
+Use this with all six segments. Attach the canonical character sheet, the relevant scene/handoff image, and a matching audio excerpt where applicable.
+
+subject_definitions:@Image1 supplies the appearance of ONE adult female lead. Its multiple views depict the same woman, not additional performers.
+Preserve her recognizable face: dense fine freckles across the nose, cheeks and forehead; high cheekbones; narrow nasal bridge; almond-shaped eyes; full red lips; sharply defined winged eyeliner.
+Hair: long blonde, center-parted loose waves extending to mid-back, flowing outside the visor and over both shoulders. Maintain the same length and texture through every camera angle.
+Costume: translucent lime sports visor with visible eye direction; fitted black short-sleeved technical jersey with lime contoured piping; separate lime wrap athletic skirt with a black numeral “8” on the wearer’s right front panel; opaque black mid-thigh cycling shorts underneath; lime wristbands; flexible black high-top dance footwear with lime accents.
+@Image2 supplies the scene composition, supporting dancers, starting pose and studio continuity. It does not override the canonical lead identity.
+Ensemble: approximately thirty distinct adult dancers wearing black sleeveless athletic tops, black wide-leg trousers and dance footwear. Only the lead wears lime.
+Studio: white cyclorama, black-and-white radial ceiling panels, glossy black floor with physically plausible reflections and clearly separated bodies. Hard high-key lighting, crisp shadows, commercial fashion-film contrast, restrained fine grain.
+Movement: explosive, grounded, professional athletic choreography. Visible weight transfers, planted feet, controlled joints and safe spacing.
+No singing or lip-sync. No face replacement, shortened hair, costume changes, duplicated lead, merged limbs or random text.
+
+Clip A — Face hook and formation · 0–6s
+References: opening portrait, costume sheet, ensemble-stage image.
+summary:Six-second opening: a motionless face hook explodes into a synchronized ensemble reveal and advancing arm strikes.
+retention_analysis:Preserve the lead’s original freckled face, long blonde waves, lime visor and technical dance costume. Retain the radial studio and mirrored floor.
+detailed_description:[Shot 1 — 0–1.5s]Static extreme close-up. The lead stares directly into the lens, chin slightly lowered. Two male dancers lean close on either side without touching or concealing her face. Hold stillness while a ceiling stripe glints across the visor.
+[Shot 2 — 1.5–2s]Her head snaps right. Blonde hair sweeps across the frame. Follow with one short whip pan, resolving quickly into sharp studio geometry.
+[Shot 3 — 2–4s]Hard cut to a wide, slightly low frontal shot. The ensemble forms a symmetrical block behind her. Everyone lowers into a grounded squat, crosses fists at chest height, then snaps arms outward in clean synchronized hits.Large condensed uppercase “HIT” appears behind the formation, briefly readable before a lime registration edge snaps into alignment.
+[Shot 4 — 4–6s]Low frontal tracking retreats as the lead advances two heavy steps, plants a stable wide stance and drives alternating diagonal arm strikes. Supporting dancers answer in a staggered front-to-back wave.End with the lead standing front-center and the ensemble upright behind her.
+overall_soundscape:Dry stomps, clipped exhales, fabric snaps and short studio reverb.
+non_diegetic_music:Add the opening section of the existing dance track in the final edit.
+
+Clip B — Kneeling wave and isolation · 6–11s
+References: canonical sheet and Clip A’s handoff.
+summary:Five-second continuation: a kneeling ensemble wave, a precise solo isolation and a controlled transition into floor choreography.
+retention_analysis:Begin from the preceding stance. Preserve the lead’s exact face, long hair, separate jersey and skirt, supporting identities and studio lighting.
+detailed_description:[Shot 1 — 0–2s]Low frontal medium-wide shot with a controlled upward tilt. The lead remains standing while the ensemble lowers onto one knee in staggered rows. Arms thrust diagonally toward the radial ceiling in a traveling wave, then sweep down.
+[Shot 2 — 2–4s]Hard cut to a tilted medium shot with a slow push-in. The lead performs one ribcage isolation, transfers weight laterally and makes a controlled upper-back extension with knees flexed. Her arm traces downward; long hair follows the torso’s inertia. Return to a stable axis.Condensed uppercase “BREAK” appears behind her shoulder, briefly separating into aligned registration plates before rejoining.
+[Shot 3 — 4–5s]Hard cut to an overhead view. The lead lowers through a bent knee, plants one palm and slides into a grounded floor pose. The ensemble folds down in an outward ripple, leaving visible gaps.End on a stable floor formation.
+overall_soundscape:Staggered knee and boot contacts, controlled breaths, palm contacts and fabric slides.
+non_diegetic_music:Continue the same master dance track in the final edit.
+
+Clip C — Repaired floor finale · 11–16s
+References: canonical sheet, corrected floor handoff, original face close-up.
+summary:Five-second floor finale with restored facial identity and long blonde hair, ending in a floor-level hero close-up.
+retention_analysis:The canonical sheet and original portrait control the lead’s identity. The corrected floor frame supplies pose, ensemble layout and camera geography. Keep the jersey and skirt separate.
+detailed_description:[Shot 1 — 0–2s]High overhead view matching the corrected floor formation. Rotate slowly clockwise as the dancers execute one grounded contraction-and-extension ripple: knees fold, arms extend, torsos turn and settle. Maintain visible gaps. The lead remains central; her long hair follows the movement naturally.
+[Shot 2 — 2–3.5s]Outer dancers push through hands and feet to stand, forming two banks around a clear central lane. The lead stays low and prepares a grounded athletic bear crawl.A brief camera roll ends in a hard cut to floor level—not a descent through bodies.
+[Shot 3 — 3.5–5s]Floor-level medium close-up. The lead advances one deliberate grounded movement toward the lens, stops and lifts her chin into direct eye contact.Reproduce her original freckles, cheekbones, lips and eyeliner. Long blonde waves remain visible over both shoulders.“OWN IT” appears behind her, with a lime registration edge aligning on the final impact. Brief final hold.
+overall_soundscape:Palm slaps, boot impacts, fabric movement and a collective exhale.
+non_diegetic_music:Retain the existing master track.
+
+Clip D — Rise and attack · 16–22s
+References: canonical sheet, repaired hero frame, corresponding six-second music excerpt.
+summary:Six-second continuation from the floor pose: an explosive rise, advancing stomps and sharp elbow accents.
+retention_analysis:Preserve the canonical face, mid-back blonde waves, current costume and studio. @Audio1 supplies this segment’s musical rhythm; it does not require the lead to sing.
+detailed_description:[Shot 1 — 0–2s]Low medium tracking begins from the crouched hero pose. The lead presses through grounded palms, draws one boot beneath her hip, pushes into a strong lunge and rises with visible weight transfer. The ensemble splits outward on kick accents.
+[Shot 2 — 2–4.5s]Low frontal full-body tracking retreats as she advances two heavy stomps to the kick pulse. She drives right and left elbow strikes away from her torso, followed by precise shoulder hits on the backbeat. No contact with other dancers.The ensemble answers in a back-to-front wave.
+[Shot 3 — 4.5–6s]Medium frontal shot eases closer. She resets into an upright wide stance, fists at chest height, lifts her chin and fixes the lens with a fierce gaze.Hold a clear facial identity checkpoint while her long hair settles.End in a stable stance.
+overall_soundscape:Boot impacts, clothing snaps and controlled breath.
+non_diegetic_music:Use @Audio1 as the rhythmic guide. Final assembly uses the corresponding original master-track section.
+
+Clip E — Formation battle · 22–28s
+References: canonical sheet, Clip D handoff, corresponding music excerpt.
+summary:Six-second formation battle: diagonal strikes, opposing ensemble waves and a decisive synchronized freeze.
+retention_analysis:Preserve the preceding stance, exact lead identity and long hair. Supporting dancers remain distinct, with clear travel lanes.
+detailed_description:[Shot 1 — 0–2.5s]Lateral full-body tracking. The lead drives alternating diagonal arm strikes with grounded step-cross-step footwork. Each boot plants before the next directional change.The left ensemble bank answers first; the right bank follows on the next accent.
+[Shot 2 — 2.5–4.5s]Hard cut to overhead. Two diagonal banks travel into a staggered symmetrical wedge. Each dancer takes two short marked steps, then plants safely.Arms sweep upward into a sharp chest-height stop. The entire formation freezes on a strong musical accent.
+[Shot 3 — 4.5–6s]Cut to a frontal medium close-up. The lead gives one final shoulder accent, then holds still. Her eyes remain focused through the visor; long hair continues moving briefly after her body stops.End front-center, ready for the next phrase.
+overall_soundscape:Alternating boot impacts, clipped breaths and fabric snaps.
+non_diegetic_music:Use @Audio1 for movement timing; preserve the original master track in the edit. No lip-sync.
+
+Clip F — Final takeover · 28–34s
+References: canonical sheet, Clip E handoff, final music excerpt.
+summary:Six-second final takeover: powerful lateral lunges, a grounded half-turn, a formation split and a planted hero finish.
+retention_analysis:Maintain the lead’s original face, freckles, long center-parted waves, visor and costume throughout the turn and final close-up.
+detailed_description:[Shot 1 — 0–2.5s]Medium-full frontal view from the preceding stance. During the musical swell, the lead sinks into a strong left lateral lunge, transfers right and delivers two sharp torso-and-shoulder hits.The ensemble contracts diagonally toward center while preserving clear gaps.
+[Shot 2 — 2.5–4s]Hard cut overhead. On the track’s drop, the lead plants and executes a powerful grounded half-turn. Her long hair follows late.The ensemble opens into two banks, forming a clear central lane. Arms snap outward on kick accents, then stop.
+[Shot 3 — 4–6s]Low frontal tracking retreats as the lead advances two heavy steps through the lane. She plants into a wide hero stance, finishes with a sharp elbow stop and lifts her chin toward the lens.End on a medium close-up of her canonical freckled face and long blonde waves.Large condensed “OWN IT” appears behind her; the lime registration edge aligns on the final impact. Hold the pose, then hard cut to black.
+overall_soundscape:Stomps, clipped exhales, fabric snaps and a short room-reverb tail.
+non_diegetic_music:Use the supplied music phrase for movement timing. Final assembly retains the continuous original song.
+```
+
+</details>
+
+**[▶ Run MiniMax H3 on Makernice](https://makernice.com/models/minimax-h3/?utm_source=github&utm_medium=prompts-repo&utm_campaign=awesome-minimax-h3-prompts)** · [Original post](https://x.com/Israa_Ali2077/status/2118387872302825914) · [↑ Top](#top)
+
+---
 
 <a id="p-2109884479619682650"></a>
 ### Couture Gown Runway Fashion Film
@@ -14,7 +163,7 @@ A 15-second vertical luxury fashion video of a model in a black couture gown, wr
 
 **MiniMax H3** · prompt by [@DaniaSafvi](https://x.com/DaniaSafvi/status/2109884479619682650) · 2026-10-13 · ♥ 95
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,254 characters)</summary>
@@ -58,7 +207,7 @@ A 15-second kawaii gyaru music video that relies on a reference image, with a on
 
 **MiniMax H3** · prompt by [@ImaStudio_ai](https://x.com/ImaStudio_ai/status/2107335719241007298) · 2026-10-06 · ♥ 39
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12; original is 16 s, max 15 s per run)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15; original is 16 s, max 15 s per run)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -297,7 +446,7 @@ A glamorous performer with sparkling crystal earrings and a silver sequin look p
 
 **MiniMax H3** · prompt by [@Zyrellix](https://x.com/Zyrellix/status/2105132975641735258) · 2026-09-30 · ♥ 144
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,092 characters)</summary>
@@ -331,7 +480,7 @@ A 15-second 16:9 fashion music video with a strict character lock to one young w
 
 **MiniMax H3** · prompt by [@ImaStudio_ai](https://x.com/ImaStudio_ai/status/2104407114206904789) · 2026-09-28 · ♥ 125
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12; original is 16 s, max 15 s per run)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15; original is 16 s, max 15 s per run)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -368,7 +517,7 @@ A 15-second pink collage fashion video locks one woman's identity to a reference
 
 **MiniMax H3** · prompt by [@ImaStudio_ai](https://x.com/ImaStudio_ai/status/2101981159970480258) · 2026-09-21 · ♥ 106
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12; original is 16 s, max 15 s per run)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15; original is 16 s, max 15 s per run)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -430,7 +579,7 @@ A 15-second K-pop style fashion video keeps one girl identical to a reference im
 
 **MiniMax H3** · prompt by [@ImaStudio_ai](https://x.com/ImaStudio_ai/status/2099704458209017874) · 2026-09-15 · ♥ 76
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -474,7 +623,7 @@ A 15-second red Y2K fashion character reveal is planned as exactly 13 cuts, with
 
 **MiniMax H3** · prompt by [@ImaStudio_ai](https://x.com/ImaStudio_ai/status/2097995538381816084) · 2026-09-10 · ♥ 124
 
-**Rerun cost** for 14 s: 480p $0.84 · 768p $1.008 · 2K $2.184 · 4K $2.688 (price list v12)
+**Rerun cost** for 14 s: 480p $0.84 · 768p $1.008 · 2K $2.184 · 4K $2.688 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -550,7 +699,7 @@ A woman in a brown knit sweater walks a seaside path with a green mountain risin
 
 **MiniMax H3** · prompt by [@CaliraVal](https://x.com/CaliraVal/status/2096833346555023816) · 2026-09-07 · ♥ 185
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,789 characters)</summary>
@@ -588,7 +737,7 @@ A 15-second fashion vlog opening on a handheld mystery package, with timed segme
 
 **MiniMax H3** · prompt by [@codewithhajra](https://x.com/codewithhajra/status/2090276653012287567) · 2026-08-20 · ♥ 230
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12; original is 16 s, max 15 s per run)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15; original is 16 s, max 15 s per run)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -676,7 +825,7 @@ A music-video prompt using an audio track and a group image, with grunge effects
 
 **MiniMax H3** · prompt by [@aisearchio](https://x.com/aisearchio/status/2082932693613043716) · 2026-07-30 · ♥ 154
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (343 characters)</summary>
@@ -702,7 +851,7 @@ A 15-second multi-shot music-video clip that uses a 16-frame storyboard image as
 
 **MiniMax H3** · prompt by [@luisnomad](https://x.com/luisnomad/status/2082754694250717186) · 2026-07-30 · ♥ 3
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,501 characters)</summary>
@@ -751,7 +900,7 @@ A fast hard-cut music-video prompt in a grainy dark-pop style with halftone dots
 
 **MiniMax H3** · prompt by [@Just_sharon7](https://x.com/Just_sharon7/status/2082711476347998615) · 2026-07-30 · ♥ 263
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (921 characters)</summary>

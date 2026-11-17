@@ -14,7 +14,7 @@ A neon arcade-style anime promo for a reference character, with timecoded segmen
 
 **MiniMax H3** · prompt by [@Mayz1169](https://x.com/Mayz1169/status/2095875210562142588) · 2026-09-04 · ♥ 93
 
-**Rerun cost** for 14 s: 480p $0.84 · 768p $1.008 · 2K $2.184 · 4K $2.688 (price list v12)
+**Rerun cost** for 14 s: 480p $0.84 · 768p $1.008 · 2K $2.184 · 4K $2.688 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 

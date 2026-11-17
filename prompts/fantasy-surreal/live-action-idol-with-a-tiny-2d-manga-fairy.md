@@ -14,7 +14,7 @@ A 15-second Y2K fashion film pairing one live-action idol with a small 2D manga 
 
 **MiniMax H3** · prompt by [@ImaStudio_ai](https://x.com/ImaStudio_ai/status/2095357375549182080) · 2026-09-03 · ♥ 33
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (4,871 characters)</summary>

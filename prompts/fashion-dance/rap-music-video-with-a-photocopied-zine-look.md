@@ -14,7 +14,7 @@ A fast hard-cut music-video prompt in a grainy dark-pop style with halftone dots
 
 **MiniMax H3** · prompt by [@Just_sharon7](https://x.com/Just_sharon7/status/2082711476347998615) · 2026-07-30 · ♥ 263
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (921 characters)</summary>

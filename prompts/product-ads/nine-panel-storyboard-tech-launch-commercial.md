@@ -14,7 +14,7 @@ A fast launch ad for an AI video platform built from nine storyboard image refer
 
 **MiniMax H3** · prompt by [@abulu8](https://x.com/abulu8/status/2085626141759709286) · 2026-08-07 · ♥ 10
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (6,849 characters)</summary>

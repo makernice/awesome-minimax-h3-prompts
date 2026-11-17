@@ -14,7 +14,7 @@ A 15-second pink collage fashion video locks one woman's identity to a reference
 
 **MiniMax H3** · prompt by [@ImaStudio_ai](https://x.com/ImaStudio_ai/status/2101981159970480258) · 2026-09-21 · ♥ 106
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12; original is 16 s, max 15 s per run)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15; original is 16 s, max 15 s per run)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 

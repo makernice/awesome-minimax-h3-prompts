@@ -14,7 +14,7 @@ A JSON-structured 9:16 stylized 3D animation ad where a hesitant runner shatters
 
 **MiniMax H3** · prompt by [@sebatheepan](https://x.com/sebatheepan/status/2084311486277599712) · 2026-08-03 · ♥ 33
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (3,981 characters)</summary>

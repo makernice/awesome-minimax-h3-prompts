@@ -14,7 +14,7 @@ A 15-second title sequence that opens on polished metal racing through darkness,
 
 **MiniMax H3** · prompt by [@CharaspowerAI](https://x.com/CharaspowerAI/status/2093715484910731416) · 2026-08-29 · ♥ 129
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,264 characters)</summary>

@@ -14,7 +14,7 @@ A 15-second tropical beach video with turquoise water, palms and coastal cliffs,
 
 **MiniMax H3** · prompt by [@CaliraVal](https://x.com/CaliraVal/status/2104438855785136257) · 2026-09-28 · ♥ 208
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (3,724 characters)</summary>
@@ -75,7 +75,7 @@ A locked-off 15-second room interior where a sunbeam slowly crosses the floor fr
 
 **MiniMax H3** · prompt by [@GlennHasABeard](https://x.com/GlennHasABeard/status/2099240686461604159) · 2026-09-13 · ♥ 10
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (299 characters)</summary>
@@ -105,7 +105,7 @@ A 15-second travel vlog runs from a whispered ASMR intro through a spinning self
 
 **MiniMax H3** · prompt by [@Zyrellix](https://x.com/Zyrellix/status/2096817125864484954) · 2026-09-07 · ♥ 147
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,049 characters)</summary>
@@ -131,7 +131,7 @@ A fast macro film where thick wet oil paint flows and builds the city of Edinbur
 
 **MiniMax H3** · prompt by [@aimikoda](https://x.com/aimikoda/status/2094490203335352524) · 2026-08-31 · ♥ 398
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (3,294 characters)</summary>
@@ -178,7 +178,7 @@ An aerial push toward packed towers as windows light up, neon signs flicker and 
 
 **MiniMax H3** · prompt by [@LudovicCreator](https://x.com/LudovicCreator/status/2087479235615031569) · 2026-08-12 · ♥ 83
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (528 characters)</summary>
@@ -204,7 +204,7 @@ A woman stands on a windy cliff and the camera tilts down over the edge toward c
 
 **MiniMax H3** · prompt by [@umesh_ai](https://x.com/umesh_ai/status/2082700637444452380) · 2026-07-30 · ♥ 75
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (492 characters)</summary>

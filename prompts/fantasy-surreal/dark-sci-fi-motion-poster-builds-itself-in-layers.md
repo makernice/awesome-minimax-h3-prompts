@@ -14,7 +14,7 @@ A vertical 10-second poster animation that starts in near darkness and adds inte
 
 **MiniMax H3** · prompt by [@LudovicCreator](https://x.com/LudovicCreator/status/2087116928473006428) · 2026-08-11 · ♥ 135
 
-**Rerun cost** for 10 s: 480p $0.60 · 768p $0.72 · 2K $1.56 · 4K $1.92 (price list v12)
+**Rerun cost** for 10 s: 480p $0.60 · 768p $0.72 · 2K $1.56 · 4K $1.92 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,367 characters)</summary>

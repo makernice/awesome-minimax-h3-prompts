@@ -14,7 +14,7 @@ A woman waits in a booth by a rain-covered window as a man sits across from her;
 
 **MiniMax H3** · prompt by [@EndFolding79421](https://x.com/EndFolding79421/status/2100797634650734840) · 2026-09-18 · ♥ 45
 
-**Rerun cost** for 10 s: 480p $0.60 · 768p $0.72 · 2K $1.56 · 4K $1.92 (price list v12)
+**Rerun cost** for 10 s: 480p $0.60 · 768p $0.72 · 2K $1.56 · 4K $1.92 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 

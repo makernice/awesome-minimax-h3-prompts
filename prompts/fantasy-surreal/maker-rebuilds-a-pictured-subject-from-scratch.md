@@ -14,7 +14,7 @@ A reference-image template showing one maker's hands rebuilding the pictured sub
 
 **MiniMax H3** · prompt by [@aimikoda](https://x.com/aimikoda/status/2095141166962311555) · 2026-09-02 · ♥ 880
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (3,279 characters)</summary>

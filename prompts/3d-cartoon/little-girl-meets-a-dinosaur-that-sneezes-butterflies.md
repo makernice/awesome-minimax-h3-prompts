@@ -14,7 +14,7 @@ A girl in a sunny forest meets a friendly dinosaur whose sneeze releases colorfu
 
 **MiniMax H3** · prompt by [@albertgao](https://x.com/albertgao/status/2085137397134561487) · 2026-08-05 · ♥ 1
 
-**Rerun cost** for 5 s: 480p $0.30 · 768p $0.36 · 2K $0.78 · 4K $0.96 (price list v12)
+**Rerun cost** for 5 s: 480p $0.30 · 768p $0.36 · 2K $0.78 · 4K $0.96 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (279 characters)</summary>

@@ -14,7 +14,7 @@ A wide shot of burning embers turning into a giant rotating fire vortex that sha
 
 **MiniMax H3** · prompt by [@CharaspowerAI](https://x.com/CharaspowerAI/status/2089291191447605442) · 2026-08-17 · ♥ 156
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (595 characters)</summary>

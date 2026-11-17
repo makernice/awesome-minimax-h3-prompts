@@ -14,7 +14,7 @@ A short cinematic clip of a woman in a brown jacket approaching and gently strok
 
 **MiniMax H3** · prompt by [@laviniavelle](https://x.com/laviniavelle/status/2106981798001680517) · 2026-10-05 · ♥ 201
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (620 characters)</summary>

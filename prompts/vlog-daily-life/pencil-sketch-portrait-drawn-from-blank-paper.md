@@ -14,7 +14,7 @@ Hands draw a portrait from a blank white page with a graphite pencil, starting w
 
 **MiniMax H3** · prompt by [@Just_sharon7](https://x.com/Just_sharon7/status/2095473707611553897) · 2026-09-03 · ♥ 217
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (3,280 characters)</summary>

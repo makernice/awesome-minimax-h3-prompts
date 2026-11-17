@@ -14,7 +14,7 @@ A multi-scene luxury fragrance spot that begins with a brunette woman in a white
 
 **MiniMax H3** · prompt by [@CaliraVal](https://x.com/CaliraVal/status/2105895582275657852) · 2026-10-02 · ♥ 225
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,847 characters)</summary>

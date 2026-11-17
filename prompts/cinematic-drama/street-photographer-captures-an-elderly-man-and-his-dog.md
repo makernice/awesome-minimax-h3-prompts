@@ -14,7 +14,7 @@ A woman photographs a man and his small dog outside a cafe, shows the shot to th
 
 **MiniMax H3** · prompt by [@aiwithaly](https://x.com/aiwithaly/status/2087102541146522089) · 2026-08-11 · ♥ 146
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (696 characters)</summary>

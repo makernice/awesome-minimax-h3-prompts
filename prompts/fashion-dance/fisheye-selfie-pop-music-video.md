@@ -14,7 +14,7 @@ A 15-second kawaii gyaru music video that relies on a reference image, with a on
 
 **MiniMax H3** · prompt by [@ImaStudio_ai](https://x.com/ImaStudio_ai/status/2107335719241007298) · 2026-10-06 · ♥ 39
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12; original is 16 s, max 15 s per run)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15; original is 16 s, max 15 s per run)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 

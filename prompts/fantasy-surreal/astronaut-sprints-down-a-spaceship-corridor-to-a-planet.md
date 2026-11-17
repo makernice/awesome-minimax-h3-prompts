@@ -14,7 +14,7 @@ A woman in a dark spacesuit runs through a corridor lit by red alarms, collapses
 
 **MiniMax H3** · prompt by [@ItsCosmicAnts](https://x.com/ItsCosmicAnts/status/2087839534155211198) · 2026-08-13 · ♥ 30
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (747 characters)</summary>

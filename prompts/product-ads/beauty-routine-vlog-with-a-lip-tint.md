@@ -14,7 +14,7 @@ A camcorder-style vlog of a young woman picking up a fictional lip tint in a mal
 
 **MiniMax H3** · prompt by [@saniaspeaks_](https://x.com/saniaspeaks_/status/2083043197937209852) · 2026-07-31 · ♥ 182
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (605 characters)</summary>

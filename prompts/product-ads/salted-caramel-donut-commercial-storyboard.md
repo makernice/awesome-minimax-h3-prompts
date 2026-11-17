@@ -14,7 +14,7 @@ A 3:4 gourmet dessert advert is laid out as a single-page storyboard of 8 produc
 
 **MiniMax H3** · prompt by [@itxsarmadd](https://x.com/itxsarmadd/status/2099447346061087216) · 2026-09-14 · ♥ 89
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,264 characters)</summary>

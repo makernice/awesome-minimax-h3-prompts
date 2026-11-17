@@ -14,7 +14,7 @@ Two 2D cartoon characters work beside live-action detectives at a nighttime crim
 
 **MiniMax H3** · prompt by [@cocktailpeanut](https://x.com/cocktailpeanut/status/2085198361989460476) · 2026-08-06 · ♥ 165
 
-**Rerun cost** for 14 s: 480p $0.84 · 768p $1.008 · 2K $2.184 · 4K $2.688 (price list v12)
+**Rerun cost** for 14 s: 480p $0.84 · 768p $1.008 · 2K $2.184 · 4K $2.688 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (978 characters)</summary>

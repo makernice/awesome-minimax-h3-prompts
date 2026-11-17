@@ -14,7 +14,7 @@ A vertical retro-futurist gouache-style animation of a bored lunar librarian who
 
 **MiniMax H3** · prompt by [@airina_xyz](https://x.com/airina_xyz/status/2085784390903173149) · 2026-08-07 · ♥ 1
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (4,748 characters)</summary>

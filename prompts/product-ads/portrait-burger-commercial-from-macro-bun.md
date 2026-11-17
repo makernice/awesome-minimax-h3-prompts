@@ -14,7 +14,7 @@ A premium vertical burger ad opening on a macro shot of a toasted bun, written s
 
 **MiniMax H3** · prompt by [@aimikoda](https://x.com/aimikoda/status/2094279178602283013) · 2026-08-31 · ♥ 418
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,483 characters)</summary>

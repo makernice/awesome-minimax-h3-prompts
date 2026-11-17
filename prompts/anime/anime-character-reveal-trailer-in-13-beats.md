@@ -14,7 +14,7 @@ A 15-second anime opening-style character reveal with 13 fast visual beats, mixi
 
 **MiniMax H3** · prompt by [@ImaStudio_ai](https://x.com/ImaStudio_ai/status/2090634362631168129) · 2026-08-21 · ♥ 120
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12; original is 16 s, max 15 s per run)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15; original is 16 s, max 15 s per run)
 
 <details>
 <summary><b>Prompt</b> (5,382 characters)</summary>

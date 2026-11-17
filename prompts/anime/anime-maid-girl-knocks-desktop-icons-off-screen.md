@@ -14,7 +14,7 @@ An anime maid swaying on a computer desktop ripples the wallpaper, drops three i
 
 **MiniMax H3** · prompt by [@Mayz1169](https://x.com/Mayz1169/status/2100932191316557922) · 2026-09-18 · ♥ 1,802
 
-**Rerun cost** for 8 s: 480p $0.48 · 768p $0.576 · 2K $1.248 · 4K $1.536 (price list v12)
+**Rerun cost** for 8 s: 480p $0.48 · 768p $0.576 · 2K $1.248 · 4K $1.536 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 

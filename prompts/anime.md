@@ -14,7 +14,7 @@ A 12-second 16:9 cartoon romp using a supplied cartoon desktop image as the exac
 
 **MiniMax H3** · prompt by [@SimplyAnnisa](https://x.com/SimplyAnnisa/status/2102261324860293180) · 2026-09-22 · ♥ 179
 
-**Rerun cost** for 12 s: 480p $0.72 · 768p $0.864 · 2K $1.872 · 4K $2.304 (price list v12)
+**Rerun cost** for 12 s: 480p $0.72 · 768p $0.864 · 2K $1.872 · 4K $2.304 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -71,7 +71,7 @@ A reference image is restyled into a retro 1970s cartoon scene of a police offic
 
 **MiniMax H3** · prompt by [@thefinnmckenty](https://x.com/thefinnmckenty/status/2102140381001617683) · 2026-09-21 · ♥ 670
 
-**Rerun cost** for 6 s: 480p $0.36 · 768p $0.432 · 2K $0.936 · 4K $1.152 (price list v12)
+**Rerun cost** for 6 s: 480p $0.36 · 768p $0.432 · 2K $0.936 · 4K $1.152 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -99,7 +99,7 @@ An anime maid swaying on a computer desktop ripples the wallpaper, drops three i
 
 **MiniMax H3** · prompt by [@Mayz1169](https://x.com/Mayz1169/status/2100932191316557922) · 2026-09-18 · ♥ 1,802
 
-**Rerun cost** for 8 s: 480p $0.48 · 768p $0.576 · 2K $1.248 · 4K $1.536 (price list v12)
+**Rerun cost** for 8 s: 480p $0.48 · 768p $0.576 · 2K $1.248 · 4K $1.536 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -139,7 +139,7 @@ A reference-driven 15-second anime character performs a fast unconventional danc
 
 **MiniMax H3** · prompt by [@aimikoda](https://x.com/aimikoda/status/2097001707683119410) · 2026-09-07 · ♥ 602
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -177,7 +177,7 @@ A 15-second moving poster mixes 2D illustration, paper collage and kinetic typog
 
 **MiniMax H3** · prompt by [@pewdenai](https://x.com/pewdenai/status/2096894572588614134) · 2026-09-07 · ♥ 12
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (6,902 characters)</summary>
@@ -203,7 +203,7 @@ A reference character cycles through ten distinct fashion poses in a reflective 
 
 **MiniMax H3** · prompt by [@aimikoda](https://x.com/aimikoda/status/2096295356526956809) · 2026-09-05 · ♥ 1,338
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -254,7 +254,7 @@ A vertical anime short where a chibi girl pops out of a profile photo and sweeps
 
 **MiniMax H3** · prompt by [@Just_sharon7](https://x.com/Just_sharon7/status/2095915218652049468) · 2026-09-04 · ♥ 147
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,166 characters)</summary>
@@ -306,7 +306,7 @@ A neon arcade-style anime promo for a reference character, with timecoded segmen
 
 **MiniMax H3** · prompt by [@Mayz1169](https://x.com/Mayz1169/status/2095875210562142588) · 2026-09-04 · ♥ 93
 
-**Rerun cost** for 14 s: 480p $0.84 · 768p $1.008 · 2K $2.184 · 4K $2.688 (price list v12)
+**Rerun cost** for 14 s: 480p $0.84 · 768p $1.008 · 2K $2.184 · 4K $2.688 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -340,7 +340,7 @@ A 13-cut, 16:9 anime-style character reveal with a different graphic language, l
 
 **MiniMax H3** · prompt by [@Just_sharon7](https://x.com/Just_sharon7/status/2094085208027103678) · 2026-08-30 · ♥ 286
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -413,7 +413,7 @@ A 15-second hyper-pop cyber-anime MV opening in neon pastel with holographic ove
 
 **MiniMax H3** · prompt by [@yourPlugAI](https://x.com/yourPlugAI/status/2090773583668621325) · 2026-08-21 · ♥ 127
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -450,7 +450,7 @@ A 15-second anime opening-style character reveal with 13 fast visual beats, mixi
 
 **MiniMax H3** · prompt by [@ImaStudio_ai](https://x.com/ImaStudio_ai/status/2090634362631168129) · 2026-08-21 · ♥ 120
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12; original is 16 s, max 15 s per run)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15; original is 16 s, max 15 s per run)
 
 <details>
 <summary><b>Prompt</b> (5,382 characters)</summary>
@@ -575,7 +575,7 @@ A 15-second burst-cut montage placing one reference character in five different 
 
 **MiniMax H3** · prompt by [@aimikoda](https://x.com/aimikoda/status/2086553240448241802) · 2026-08-09 · ♥ 336
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -637,7 +637,7 @@ A vertical 15-second character reveal that keeps a reference design intact and m
 
 **MiniMax H3** · prompt by [@aimikoda](https://x.com/aimikoda/status/2086412223061135392) · 2026-08-09 · ♥ 1,514
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -688,7 +688,7 @@ A character reference and an audio track drive a beat-synced title sequence of f
 
 **MiniMax H3** · prompt by [@doctorwasif](https://x.com/doctorwasif/status/2085599659326935100) · 2026-08-07 · ♥ 325
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -719,7 +719,7 @@ A static chibi poster is animated into a ten-second layered assembly where borde
 
 **MiniMax H3** · prompt by [@LudovicCreator](https://x.com/LudovicCreator/status/2084519725405483220) · 2026-08-04 · ♥ 44
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,690 characters)</summary>
@@ -750,7 +750,7 @@ A fast anime title sequence cutting between pink, red and black-haired swordswom
 
 **MiniMax H3** · prompt by [@aimikoda](https://x.com/aimikoda/status/2083611951003734471) · 2026-08-01 · ♥ 216
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 

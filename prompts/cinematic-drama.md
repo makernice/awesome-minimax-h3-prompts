@@ -14,7 +14,7 @@ A 15-second emotional vertical short that starts from a provided image and keeps
 
 **MiniMax H3** · prompt by [@hey_am_cherry](https://x.com/hey_am_cherry/status/2113115486393409560) · 2026-10-22 · ♥ 215
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -74,7 +74,7 @@ A story-style prose prompt with no camera terms, following a waitress walking ho
 
 **MiniMax H3** · prompt by [@EndFolding79421](https://x.com/EndFolding79421/status/2109791105671700721) · 2026-10-12 · ♥ 721
 
-**Rerun cost** for 12 s: 480p $0.72 · 768p $0.864 · 2K $1.872 · 4K $2.304 (price list v12)
+**Rerun cost** for 12 s: 480p $0.72 · 768p $0.864 · 2K $1.872 · 4K $2.304 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,518 characters)</summary>
@@ -120,7 +120,7 @@ A comedic back-seat scene with a woman sharing chips with a raccoon and a capuch
 
 **MiniMax H3** · prompt by [@laviniavelle](https://x.com/laviniavelle/status/2108851182244606445) · 2026-10-10 · ♥ 160
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (686 characters)</summary>
@@ -146,7 +146,7 @@ A single continuous fixed-camera take of a woman in profile as a train arrives, 
 
 **MiniMax H3** · prompt by [@kentdhani](https://x.com/kentdhani/status/2107736392247992627) · 2026-10-07 · ♥ 202
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (8,562 characters)</summary>
@@ -196,7 +196,7 @@ A 10-second timecoded scene on an empty desert road with no dialogue or music, u
 
 **MiniMax H3** · prompt by [@EndFolding79421](https://x.com/EndFolding79421/status/2106734170332389540) · 2026-10-04 · ♥ 58
 
-**Rerun cost** for 10 s: 480p $0.60 · 768p $0.72 · 2K $1.56 · 4K $1.92 (price list v12)
+**Rerun cost** for 10 s: 480p $0.60 · 768p $0.72 · 2K $1.56 · 4K $1.92 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -341,7 +341,7 @@ A woman waits in a booth by a rain-covered window as a man sits across from her;
 
 **MiniMax H3** · prompt by [@EndFolding79421](https://x.com/EndFolding79421/status/2100797634650734840) · 2026-09-18 · ♥ 45
 
-**Rerun cost** for 10 s: 480p $0.60 · 768p $0.72 · 2K $1.56 · 4K $1.92 (price list v12)
+**Rerun cost** for 10 s: 480p $0.60 · 768p $0.72 · 2K $1.56 · 4K $1.92 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -389,7 +389,7 @@ A man angrily rants about skincare in a single shot of rapid cuts, from dirty cl
 
 **MiniMax H3** · prompt by [@ai_artworkgen](https://x.com/ai_artworkgen/status/2098415995408818272) · 2026-09-11 · ♥ 123
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 
@@ -423,7 +423,7 @@ Three women in early-1900s dress move through an ordinary Paris market morning; 
 
 **MiniMax H3** · prompt by [@ZephyraLeigh](https://x.com/ZephyraLeigh/status/2097919526432370965) · 2026-09-10 · ♥ 50
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,728 characters)</summary>
@@ -476,7 +476,7 @@ A live comedy club special in five timed shots, with scripted jokes delivered li
 
 **MiniMax H3** · prompt by [@azed_ai](https://x.com/azed_ai/status/2087208466264076759) · 2026-08-11 · ♥ 87
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,936 characters)</summary>
@@ -543,7 +543,7 @@ A woman photographs a man and his small dog outside a cafe, shows the shot to th
 
 **MiniMax H3** · prompt by [@aiwithaly](https://x.com/aiwithaly/status/2087102541146522089) · 2026-08-11 · ♥ 146
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (696 characters)</summary>
@@ -569,7 +569,7 @@ A timecoded arena story that contrasts repeated failed attempts with one calm su
 
 **MiniMax H3** · prompt by [@bmx_ai13](https://x.com/bmx_ai13/status/2085584972778229978) · 2026-08-07 · ♥ 12
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (3,584 characters)</summary>
@@ -613,7 +613,7 @@ Two 2D cartoon characters work beside live-action detectives at a nighttime crim
 
 **MiniMax H3** · prompt by [@cocktailpeanut](https://x.com/cocktailpeanut/status/2085198361989460476) · 2026-08-06 · ♥ 165
 
-**Rerun cost** for 14 s: 480p $0.84 · 768p $1.008 · 2K $2.184 · 4K $2.688 (price list v12)
+**Rerun cost** for 14 s: 480p $0.84 · 768p $1.008 · 2K $2.184 · 4K $2.688 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (978 characters)</summary>
@@ -639,7 +639,7 @@ Two coworkers argue across a small break room table in one continuous handheld s
 
 **MiniMax H3** · prompt by [@Arminn_Ai](https://x.com/Arminn_Ai/status/2084619631742837115) · 2026-08-04 · ♥ 255
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,240 characters)</summary>
@@ -687,7 +687,7 @@ A documentary-style comedy sketch in an office conference room with handheld ref
 
 **MiniMax H3** · prompt by [@Arminn_Ai](https://x.com/Arminn_Ai/status/2084387316286595436) · 2026-08-03 · ♥ 421
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,553 characters)</summary>
@@ -751,7 +751,7 @@ A 15-second ultra-realistic story of a woman opening an old door to a hidden gar
 
 **MiniMax H3** · prompt by [@aiwithaly](https://x.com/aiwithaly/status/2084141213574459646) · 2026-08-03 · ♥ 165
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (880 characters)</summary>
@@ -777,7 +777,7 @@ A 15-second text-animation prompt where each phrase of a quote changes the desig
 
 **MiniMax H3** · prompt by [@umesh_ai](https://x.com/umesh_ai/status/2083909535593644291) · 2026-08-02 · ♥ 338
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (3,814 characters)</summary>
@@ -803,7 +803,7 @@ A 15-second concert clip in a gritty documentary style, with a global subject bl
 
 **MiniMax H3** · prompt by [@BrentLynch](https://x.com/BrentLynch/status/2082561712914567207) · 2026-07-29 · ♥ 169
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,772 characters)</summary>

@@ -14,7 +14,7 @@ A 12-second 16:9 cartoon romp using a supplied cartoon desktop image as the exac
 
 **MiniMax H3** · prompt by [@SimplyAnnisa](https://x.com/SimplyAnnisa/status/2102261324860293180) · 2026-09-22 · ♥ 179
 
-**Rerun cost** for 12 s: 480p $0.72 · 768p $0.864 · 2K $1.872 · 4K $2.304 (price list v12)
+**Rerun cost** for 12 s: 480p $0.72 · 768p $0.864 · 2K $1.872 · 4K $2.304 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 

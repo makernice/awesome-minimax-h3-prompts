@@ -14,7 +14,7 @@ A 15-second hyper-pop cyber-anime MV opening in neon pastel with holographic ove
 
 **MiniMax H3** · prompt by [@yourPlugAI](https://x.com/yourPlugAI/status/2090773583668621325) · 2026-08-21 · ♥ 127
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 

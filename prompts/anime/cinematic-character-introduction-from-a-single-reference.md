@@ -14,7 +14,7 @@ A vertical 15-second character reveal that keeps a reference design intact and m
 
 **MiniMax H3** · prompt by [@aimikoda](https://x.com/aimikoda/status/2086412223061135392) · 2026-08-09 · ♥ 1,514
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 

@@ -14,7 +14,7 @@ A 15-second multi-shot music-video clip that uses a 16-frame storyboard image as
 
 **MiniMax H3** · prompt by [@luisnomad](https://x.com/luisnomad/status/2082754694250717186) · 2026-07-30 · ♥ 3
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,501 characters)</summary>

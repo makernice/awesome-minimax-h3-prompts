@@ -14,7 +14,7 @@ A single-page 3:4 premium storyboard for a frozen dessert commercial, laid out a
 
 **MiniMax H3** · prompt by [@itxabdullaa](https://x.com/itxabdullaa/status/2096555195618689457) · 2026-09-06 · ♥ 175
 
-**Rerun cost** for 10 s: 480p $0.60 · 768p $0.72 · 2K $1.56 · 4K $1.92 (price list v12)
+**Rerun cost** for 10 s: 480p $0.60 · 768p $0.72 · 2K $1.56 · 4K $1.92 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,352 characters)</summary>

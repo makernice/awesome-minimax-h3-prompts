@@ -14,7 +14,7 @@ A 3:4 premium dessert ad is planned as a single-page storyboard of 8 product-foc
 
 **MiniMax H3** · prompt by [@itxabdullaa](https://x.com/itxabdullaa/status/2097307424638333063) · 2026-09-08 · ♥ 111
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (3,146 characters)</summary>

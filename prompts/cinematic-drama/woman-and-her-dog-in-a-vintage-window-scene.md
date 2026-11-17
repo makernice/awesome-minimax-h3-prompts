@@ -14,7 +14,7 @@ A 15-second emotional vertical short that starts from a provided image and keeps
 
 **MiniMax H3** · prompt by [@hey_am_cherry](https://x.com/hey_am_cherry/status/2113115486393409560) · 2026-10-22 · ♥ 215
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 

@@ -14,7 +14,7 @@ A man angrily rants about skincare in a single shot of rapid cuts, from dirty cl
 
 **MiniMax H3** · prompt by [@ai_artworkgen](https://x.com/ai_artworkgen/status/2098415995408818272) · 2026-09-11 · ♥ 123
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 

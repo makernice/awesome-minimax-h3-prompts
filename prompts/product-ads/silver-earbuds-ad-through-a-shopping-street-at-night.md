@@ -14,7 +14,7 @@ A 15-second product ad opening on the earbuds and case, then following a stylish
 
 **MiniMax H3** · prompt by [@ayzalnooor24521](https://x.com/ayzalnooor24521/status/2087042771257540945) · 2026-08-11 · ♥ 174
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (539 characters)</summary>

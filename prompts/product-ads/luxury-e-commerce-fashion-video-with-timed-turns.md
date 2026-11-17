@@ -14,7 +14,7 @@ A 15-second fashion product video with timed cuts from a three-quarter angle to 
 
 **MiniMax H3** · prompt by [@LudovicCreator](https://x.com/LudovicCreator/status/2082745557085241351) · 2026-07-30 · ♥ 57
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12; original is 30 s, max 15 s per run)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15; original is 30 s, max 15 s per run)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 

@@ -14,7 +14,7 @@ Three women in early-1900s dress move through an ordinary Paris market morning; 
 
 **MiniMax H3** · prompt by [@ZephyraLeigh](https://x.com/ZephyraLeigh/status/2097919526432370965) · 2026-09-10 · ♥ 50
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,728 characters)</summary>

@@ -14,7 +14,7 @@ A 15-second action-comedy animation where a person sends a text by mistake and a
 
 **MiniMax H3** · prompt by [@AllaAisling](https://x.com/AllaAisling/status/2095976391120494764) · 2026-09-04 · ♥ 37
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,990 characters)</summary>

@@ -14,7 +14,7 @@ A still sci-fi poster is animated into a ten-second reveal where the frame, typo
 
 **MiniMax H3** · prompt by [@LudovicCreator](https://x.com/LudovicCreator/status/2083628852165672988) · 2026-08-01 · ♥ 55
 
-**Rerun cost** for 10 s: 480p $0.60 · 768p $0.72 · 2K $1.56 · 4K $1.92 (price list v12)
+**Rerun cost** for 10 s: 480p $0.60 · 768p $0.72 · 2K $1.56 · 4K $1.92 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (1,290 characters)</summary>

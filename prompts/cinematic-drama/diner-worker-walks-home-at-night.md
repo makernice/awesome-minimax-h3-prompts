@@ -14,7 +14,7 @@ A story-style prose prompt with no camera terms, following a waitress walking ho
 
 **MiniMax H3** · prompt by [@EndFolding79421](https://x.com/EndFolding79421/status/2109791105671700721) · 2026-10-12 · ♥ 721
 
-**Rerun cost** for 12 s: 480p $0.72 · 768p $0.864 · 2K $1.872 · 4K $2.304 (price list v12)
+**Rerun cost** for 12 s: 480p $0.72 · 768p $0.864 · 2K $1.872 · 4K $2.304 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (2,518 characters)</summary>

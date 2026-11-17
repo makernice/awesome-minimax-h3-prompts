@@ -2,12 +2,12 @@
 
 <h1 align="center">Awesome MiniMax H3 Prompts</h1>
 
-<p align="center"><b>114 MiniMax H3 (Hailuo AI) video prompts, hand-picked from creators on X</b> — not scraped. Every clip was watched and every prompt checked against the creator's own post,<br>each one credited and one click away from a rerun on Makernice with the price shown first.</p>
+<p align="center"><b>117 MiniMax H3 (Hailuo AI) video prompts, hand-picked from creators on X</b> — not scraped. Every clip was watched and every prompt checked against the creator's own post,<br>each one credited and one click away from a rerun on Makernice with the price shown first.</p>
 
 <p align="center">
-<a href="#-browse-by-category"><img src="https://img.shields.io/badge/prompts-114-111?style=flat-square"></a>
+<a href="#-browse-by-category"><img src="https://img.shields.io/badge/prompts-117-111?style=flat-square"></a>
 <a href="#-browse-by-category"><img src="https://img.shields.io/badge/categories-9-6e40c9?style=flat-square"></a>
-<img src="https://img.shields.io/badge/updated-2026--11--06-1f883d?style=flat-square">
+<img src="https://img.shields.io/badge/updated-2026--11--17-1f883d?style=flat-square">
 <a href="https://makernice.com/models/minimax-h3/?utm_source=github&utm_medium=prompts-repo&utm_campaign=awesome-minimax-h3-prompts"><img src="https://img.shields.io/badge/MiniMax%20H3-from%20%240.06%2Fs-0969da?style=flat-square"></a>
 <a href="#%EF%B8%8F-license--reuse"><img src="https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-yellow?style=flat-square"></a>
 </p>
@@ -33,8 +33,8 @@
 ## 🗂️ Browse by category
 
 <table>
-<tr><td width="33%" valign="top" align="center"><a href="prompts/fantasy-surreal.md"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2088928781385752576/pu/img/Wi60N31thK5R5Yue.jpg?format=webp&name=small" width="256" alt="Fantasy &amp; Surreal"></a><br><b>🪐 <a href="prompts/fantasy-surreal.md">Fantasy &amp; Surreal</a></b><br><sub>26 prompts</sub></td><td width="33%" valign="top" align="center"><a href="prompts/product-ads.md"><img src="https://pbs.twimg.com/amplify_video_thumb/2083043141054054400/img/4Flo2VbuRU6HadtD.jpg?format=webp&name=small" width="256" alt="Product (UGC &amp; Ads)"></a><br><b>🛍️ <a href="prompts/product-ads.md">Product (UGC &amp; Ads)</a></b><br><sub>18 prompts</sub></td><td width="33%" valign="top" align="center"><a href="prompts/cinematic-drama.md"><img src="https://pbs.twimg.com/amplify_video_thumb/2107735924826370048/img/zLUh3mtXeVeQhN7h.jpg?format=webp&name=small" width="256" alt="Cinematic &amp; Drama"></a><br><b>🎭 <a href="prompts/cinematic-drama.md">Cinematic &amp; Drama</a></b><br><sub>17 prompts</sub></td></tr>
-<tr><td width="33%" valign="top" align="center"><a href="prompts/anime.md"><img src="https://pbs.twimg.com/amplify_video_thumb/2094084870742159360/img/GIzJRac3prAGA1eo.jpg?format=webp&name=small" width="256" alt="Anime"></a><br><b>🌸 <a href="prompts/anime.md">Anime</a></b><br><sub>16 prompts</sub></td><td width="33%" valign="top" align="center"><a href="prompts/fashion-dance.md"><img src="https://pbs.twimg.com/amplify_video_thumb/2105132835384299520/img/JSYpHJkcBp5qwvQg.jpg?format=webp&name=small" width="256" alt="Fashion &amp; Dance"></a><br><b>👗 <a href="prompts/fashion-dance.md">Fashion &amp; Dance</a></b><br><sub>12 prompts</sub></td><td width="33%" valign="top" align="center"><a href="prompts/3d-cartoon.md"><img src="https://pbs.twimg.com/amplify_video_thumb/2084892138207313920/img/drgjWyYCmzypr4IC.jpg?format=webp&name=small" width="256" alt="3D &amp; Cartoon"></a><br><b>🧸 <a href="prompts/3d-cartoon.md">3D &amp; Cartoon</a></b><br><sub>12 prompts</sub></td></tr>
+<tr><td width="33%" valign="top" align="center"><a href="prompts/fantasy-surreal.md"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2088928781385752576/pu/img/Wi60N31thK5R5Yue.jpg?format=webp&name=small" width="256" alt="Fantasy &amp; Surreal"></a><br><b>🪐 <a href="prompts/fantasy-surreal.md">Fantasy &amp; Surreal</a></b><br><sub>26 prompts</sub></td><td width="33%" valign="top" align="center"><a href="prompts/product-ads.md"><img src="https://pbs.twimg.com/amplify_video_thumb/2083043141054054400/img/4Flo2VbuRU6HadtD.jpg?format=webp&name=small" width="256" alt="Product (UGC &amp; Ads)"></a><br><b>🛍️ <a href="prompts/product-ads.md">Product (UGC &amp; Ads)</a></b><br><sub>19 prompts</sub></td><td width="33%" valign="top" align="center"><a href="prompts/cinematic-drama.md"><img src="https://pbs.twimg.com/amplify_video_thumb/2107735924826370048/img/zLUh3mtXeVeQhN7h.jpg?format=webp&name=small" width="256" alt="Cinematic &amp; Drama"></a><br><b>🎭 <a href="prompts/cinematic-drama.md">Cinematic &amp; Drama</a></b><br><sub>17 prompts</sub></td></tr>
+<tr><td width="33%" valign="top" align="center"><a href="prompts/anime.md"><img src="https://pbs.twimg.com/amplify_video_thumb/2094084870742159360/img/GIzJRac3prAGA1eo.jpg?format=webp&name=small" width="256" alt="Anime"></a><br><b>🌸 <a href="prompts/anime.md">Anime</a></b><br><sub>16 prompts</sub></td><td width="33%" valign="top" align="center"><a href="prompts/fashion-dance.md"><img src="https://pbs.twimg.com/amplify_video_thumb/2105132835384299520/img/JSYpHJkcBp5qwvQg.jpg?format=webp&name=small" width="256" alt="Fashion &amp; Dance"></a><br><b>👗 <a href="prompts/fashion-dance.md">Fashion &amp; Dance</a></b><br><sub>14 prompts</sub></td><td width="33%" valign="top" align="center"><a href="prompts/3d-cartoon.md"><img src="https://pbs.twimg.com/amplify_video_thumb/2084892138207313920/img/drgjWyYCmzypr4IC.jpg?format=webp&name=small" width="256" alt="3D &amp; Cartoon"></a><br><b>🧸 <a href="prompts/3d-cartoon.md">3D &amp; Cartoon</a></b><br><sub>12 prompts</sub></td></tr>
 <tr><td width="33%" valign="top" align="center"><a href="prompts/travel-nature.md"><img src="https://pbs.twimg.com/amplify_video_thumb/2096816674007863297/img/vgUoXnscXSt2KZyO.jpg?format=webp&name=small" width="256" alt="Travel &amp; Nature"></a><br><b>🏔️ <a href="prompts/travel-nature.md">Travel &amp; Nature</a></b><br><sub>6 prompts</sub></td><td width="33%" valign="top" align="center"><a href="prompts/vlog-daily-life.md"><img src="https://pbs.twimg.com/amplify_video_thumb/2085233539185061888/img/ZAkMSVzHz9ihLPyD.jpg?format=webp&name=small" width="256" alt="Vlog &amp; Daily Life"></a><br><b>📱 <a href="prompts/vlog-daily-life.md">Vlog &amp; Daily Life</a></b><br><sub>5 prompts</sub></td><td width="33%" valign="top" align="center"><a href="prompts/action.md"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2084338547926970368/pu/img/vo4w2TVz5to07gcI.jpg?format=webp&name=small" width="256" alt="Action &amp; Martial Arts"></a><br><b>💥 <a href="prompts/action.md">Action &amp; Martial Arts</a></b><br><sub>2 prompts</sub></td></tr>
 </table>
 
@@ -47,7 +47,7 @@
 
 ## 🔥 Most liked
 
-Likes on the original X post, read on 2026-11-06.
+Likes on the original X post, read on 2026-11-17.
 
 | # | | Prompt | Category | Length | Creator | ♥ on X |
 |---|---|---|---|---|---|---|
@@ -64,7 +64,7 @@ Likes on the original X post, read on 2026-11-06.
 
 ## 🎬 MiniMax H3 at a glance
 
-| Model on Makernice (price list v12) | Length per run | Price per second | Modes | Aspect ratios |
+| Model on Makernice (price list v15) | Length per run | Price per second | Modes | Aspect ratios |
 |---|---|---|---|---|
 | MiniMax H3 | 5–15 s | 480p $0.06 · 768p $0.072 · 2K $0.156 · 4K $0.192 | Text-to-video · Image-to-video · First and last frame · up to 5 reference images | 21:9, 16:9, 4:3, 1:1, 3:4, 9:16 |
 | MiniMax H3 Max | 5–15 s | 480p $0.045216 · 768p $0.068544 · 1080p $0.1536 | Text-to-video · Image-to-video · First and last frame · up to 4 reference images | 21:9, 16:9, 4:3, 1:1, 3:4, 9:16 |
@@ -73,9 +73,9 @@ Failed, timed-out or canceled-while-queued runs release the hold in full.
 
 ## 💡 What these prompts teach
 
-- **Long clips are written in parts.** 46 of the 114 split the clip into numbered shots, scenes or time codes.
-- **Name the camera.** 98 of the 114 say how the camera moves or where it sits.
-- **Write the sound.** 62 of the 114 describe what you should hear.
+- **Long clips are written in parts.** 48 of the 117 split the clip into numbered shots, scenes or time codes.
+- **Name the camera.** 101 of the 117 say how the camera moves or where it sits.
+- **Write the sound.** 64 of the 117 describe what you should hear.
 - **Length is not quality.** These run from 258 to 24,651 characters.
 
 ## ▶️ Run these prompts
@@ -101,13 +101,13 @@ curl -s https://api.makernice.com/v1/generations/quote \
 
 | Metric | Value |
 |---|---|
-| Prompts in this repository | 114 |
-| Unique creators | 56 |
+| Prompts in this repository | 117 |
+| Unique creators | 57 |
 | Categories | 9 |
-| Multi-shot or time-coded prompts | 46 |
-| Originals that use reference images | 32 |
+| Multi-shot or time-coded prompts | 48 |
+| Originals that use reference images | 34 |
 | Median prompt length | 2,027 characters |
-| Last updated | 2026-11-06 |
+| Last updated | 2026-11-17 |
 
 ## 🤝 How to contribute
 

@@ -14,7 +14,7 @@ A reference-driven 15-second anime character performs a fast unconventional danc
 
 **MiniMax H3** · prompt by [@aimikoda](https://x.com/aimikoda/status/2097001707683119410) · 2026-09-07 · ♥ 602
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 

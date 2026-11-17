@@ -14,7 +14,7 @@ A very short prompt in Turkish asks for a multi-shot, documentary-style concert 
 
 **MiniMax H3** · prompt by [@ozansihay](https://x.com/ozansihay/status/2085420070952649179) · 2026-08-06 · ♥ 236
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12; original is 110 s, max 15 s per run)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15; original is 110 s, max 15 s per run)
 
 <details>
 <summary><b>Prompt</b> (329 characters)</summary>

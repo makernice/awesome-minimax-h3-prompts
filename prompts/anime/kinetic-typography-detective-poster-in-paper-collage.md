@@ -14,7 +14,7 @@ A 15-second moving poster mixes 2D illustration, paper collage and kinetic typog
 
 **MiniMax H3** · prompt by [@pewdenai](https://x.com/pewdenai/status/2096894572588614134) · 2026-09-07 · ♥ 12
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (6,902 characters)</summary>

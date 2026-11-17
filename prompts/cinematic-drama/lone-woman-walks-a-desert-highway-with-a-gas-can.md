@@ -14,7 +14,7 @@ A 10-second timecoded scene on an empty desert road with no dialogue or music, u
 
 **MiniMax H3** · prompt by [@EndFolding79421](https://x.com/EndFolding79421/status/2106734170332389540) · 2026-10-04 · ♥ 58
 
-**Rerun cost** for 10 s: 480p $0.60 · 768p $0.72 · 2K $1.56 · 4K $1.92 (price list v12)
+**Rerun cost** for 10 s: 480p $0.60 · 768p $0.72 · 2K $1.56 · 4K $1.92 (price list v15)
 
 > The original uses reference images. Add your own reference images when you rerun it.
 

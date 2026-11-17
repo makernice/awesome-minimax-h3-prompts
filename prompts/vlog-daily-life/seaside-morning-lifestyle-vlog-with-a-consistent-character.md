@@ -14,7 +14,7 @@ A vertical 15-second vlog of one young woman at the sea, with her face, hair and
 
 **MiniMax H3** · prompt by [@ayzalnooor24521](https://x.com/ayzalnooor24521/status/2086671141998059973) · 2026-08-10 · ♥ 188
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (3,349 characters)</summary>

@@ -14,7 +14,7 @@ A timecoded arena story that contrasts repeated failed attempts with one calm su
 
 **MiniMax H3** · prompt by [@bmx_ai13](https://x.com/bmx_ai13/status/2085584972778229978) · 2026-08-07 · ♥ 12
 
-**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v12)
+**Rerun cost** for 15 s: 480p $0.90 · 768p $1.08 · 2K $2.34 · 4K $2.88 (price list v15)
 
 <details>
 <summary><b>Prompt</b> (3,584 characters)</summary>
